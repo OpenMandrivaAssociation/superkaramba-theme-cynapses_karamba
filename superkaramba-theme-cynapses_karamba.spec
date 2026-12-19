@@ -4,7 +4,7 @@
 Summary:	Monitoring theme for superkaramba
 Name:		superkaramba-theme-%{theme_name}
 Version:	2.0.alpha
-Release:	8
+Release:	9
 License:	GPL
 Group:		Monitoring
 Url:		https://www.cynapses.org/
